@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f3e9">
+  <title>Login | Mitra — Andhra Pradesh College Guide</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-page">
+    <header class="brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-copy">
+        <strong>mitra<span>.</span></strong>
+        <small>ANDHRA PRADESH COLLEGE GUIDE</small>
+      </span>
+    </header>
+
+    <section class="login-card">
+      <div class="welcome-panel">
+        <div class="welcome-symbol" aria-hidden="true">✳</div>
+        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Welcome<br>back.</h1>
+        <p class="welcome-text">Your college journey, made a little clearer. Sign in to continue exploring your options with Mitra.</p>
+        <div class="welcome-foot">A thoughtful guide for students across Andhra Pradesh.</div>
+      </div>
+
+      <div class="form-panel">
+        <p class="form-kicker">WELCOME TO MITRA</p>
+        <h2>Sign in to your account</h2>
+        <p class="form-description">Enter your details below to continue.</p>
+
+        <form id="loginForm" action="index.html" method="get">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+          <label for="password">Password</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button id="togglePassword" type="button" aria-label="Show password">Show</button>
+          </div>
+
+          <button class="submit-button" type="submit">Login <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="form-note">This is a front-end login page. It does not verify account credentials.</p>
+      </div>
+    </section>
+
+    <footer>MITRA <span>·</span> Made for students shaping their future</footer>
+  </main>
+
+  <script>
+    const passwordInput = document.getElementById('password');
+    const toggleButton = document.getElementById('togglePassword');
+    toggleButton.addEventListener('click', () => {
+      const isHidden = passwordInput.type === 'password';
+      passwordInput.type = isHidden ? 'text' : 'password';
+      toggleButton.textContent = isHidden ? 'Hide' : 'Show';
+      toggleButton.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+    });
+  </script>
+</body>
+</html>
